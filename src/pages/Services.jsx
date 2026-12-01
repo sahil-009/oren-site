@@ -1,6 +1,8 @@
+import { Fragment } from 'react'
 import { Link } from 'react-router-dom'
 import PageHeader from '../components/PageHeader.jsx'
 import Icon from '../components/Icon.jsx'
+import PhotoBand from '../components/PhotoBand.jsx'
 import { serviceGroups, slug } from '../data.js'
 
 const steps = [
@@ -15,13 +17,19 @@ export default function Services() {
     <>
       <PageHeader
         eyebrow="Services"
-        image="cta.jpg"
+        image="pipes.jpg"
         title="Energy products and trading solutions"
         subtitle="8 product lines and 3 trading solutions for industrial, commercial and trading clients. Every one with a specification, an agreed window and a named contact."
       />
 
       {serviceGroups.map((g, gi) => (
-      <section key={g.id} className="section" data-theme="light"
+      <Fragment key={g.id}>
+      {gi > 0 && (
+        <PhotoBand image="about.jpg" eyebrow="Around the cargo">
+          Shipping, storage and compliance, arranged around your product and run by the same named contact.
+        </PhotoBand>
+      )}
+      <section className="section" data-theme="light"
         style={gi ? { background: 'var(--surface-raised)' } : undefined}>
         <div className="container">
           <div className="section-head">
@@ -50,6 +58,7 @@ export default function Services() {
           ))}
         </div>
       </section>
+      </Fragment>
       ))}
 
       <section className="section">

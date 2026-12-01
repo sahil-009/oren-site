@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import PageHeader from '../components/PageHeader.jsx'
 import Icon from '../components/Icon.jsx'
+import PhotoBand from '../components/PhotoBand.jsx'
 import { promises } from '../data.js'
 
 const facts = [
@@ -39,7 +40,7 @@ export default function Information() {
     <>
       <PageHeader
         eyebrow="Information"
-        image="about.jpg"
+        image="sea.jpg"
         title="About Oren Energy Service"
         subtitle="Who we are, how we work and what you can hold us to."
       />
@@ -96,6 +97,10 @@ export default function Information() {
           </ol>
         </div>
       </section>
+
+      <PhotoBand image="cta.jpg" eyebrow="Our standard">
+        What we commit to, we deliver. What we cannot commit to, we say early.
+      </PhotoBand>
 
       <section className="section" data-theme="light" style={{ background: 'var(--surface-raised)' }}>
         <div className="container">

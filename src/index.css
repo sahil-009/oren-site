@@ -205,6 +205,8 @@ p { color: var(--ink-muted); }
 .photo-bg::after { background: rgba(11, 11, 12, 0.74); }
 .hero.photo-bg::before { background-position: right center; }
 .hero.photo-bg::after { background: rgba(11, 11, 12, 0.45); }
+.photo-band { padding-block: clamp(80px, 11vw, 144px); }
+.photo-band .band-text { max-width: 760px; font: 600 clamp(24px, 3vw, 36px)/1.25 var(--font-display); color: #f5f3ee; margin: 0; }
 .page-header.photo-bg { padding-block: clamp(96px, 12vw, 160px); }
 
 .intro-photo { grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }

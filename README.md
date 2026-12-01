@@ -29,7 +29,8 @@ npm run preview    # serves the build on port 4173
   (phone, WhatsApp, email and address are **placeholders**, marked `PLACEHOLDER`)
 - Brand colours, fonts and spacing: top of `src/index.css`
 - Logos: `public/brand/`
-- Background images: `public/images/` (`hero.jpg`, `about.jpg`, `cta.jpg`).
+- Background images: `public/images/` (`hero.jpg`, `about.jpg`, `cta.jpg`,
+  `pipes.jpg`, `sea.jpg`, `city.jpg`).
   These are AI-generated abstract textures; replace with real operations
   photography when available, keeping the same file names.
 

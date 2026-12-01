@@ -35,7 +35,7 @@ export default function Contact() {
     <>
       <PageHeader
         eyebrow="Contact"
-        image="hero.jpg"
+        image="city.jpg"
         title="Send us your requirement"
         subtitle="Tell us the product, quantity, location and date. A named account lead will reply within 1 business day."
       />
