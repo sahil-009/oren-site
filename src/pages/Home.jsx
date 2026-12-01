@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { company, services, promises, sectors, products, slug } from '../data.js'
+import { company, serviceGroups, promises, sectors, products, slug } from '../data.js'
 import Icon from '../components/Icon.jsx'
 
 export default function Home() {
@@ -12,8 +12,8 @@ export default function Home() {
           <span className="rule" aria-hidden="true" />
           <h1>{company.tagline}</h1>
           <p className="lead">
-            Oren Energy Service sources, trades and delivers petroleum products
-            for industrial, commercial and trading clients across the Gulf and
+            Oren Energy Service sources, trades and delivers petroleum products,
+            petrochemicals and fertilisers for industrial, commercial and trading clients across the Gulf and
             beyond.
           </p>
           <div className="hero-actions">
@@ -58,24 +58,29 @@ export default function Home() {
             <div>
               <span className="eyebrow">Services</span>
               <span className="rule" aria-hidden="true" />
-              <h2>What we supply</h2>
+              <h2>What we supply and arrange</h2>
             </div>
             <Link to="/services" className="link-line">All services</Link>
           </div>
-          <div className="tile-grid">
-            {services.map((s) => (
-              <Link key={s.title} to={`/services#${slug(s.title)}`} className="tile">
-                <Icon name={s.icon} size={28} />
-                <h3>{s.title}</h3>
-                <p>{s.short}</p>
-                <span className="specs">
-                  {s.specs.map((x) => (
-                    <span key={x} className="spec">{x}</span>
-                  ))}
-                </span>
-              </Link>
-            ))}
-          </div>
+          {serviceGroups.map((g) => (
+            <div key={g.id} className="tile-group">
+              <span className="label">{g.label}</span>
+              <div className={`tile-grid tile-grid-${g.id}`}>
+                {g.items.map((s) => (
+                  <Link key={s.title} to={`/services#${slug(s.title)}`} className="tile">
+                    <Icon name={s.icon} size={28} />
+                    <h3>{s.title}</h3>
+                    <p>{s.short}</p>
+                    <span className="specs">
+                      {s.specs.map((x) => (
+                        <span key={x} className="spec">{x}</span>
+                      ))}
+                    </span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+          ))}
         </div>
       </section>
 

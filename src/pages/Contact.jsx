@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import PageHeader from '../components/PageHeader.jsx'
 import Icon from '../components/Icon.jsx'
-import { company, services } from '../data.js'
+import { company, serviceGroups } from '../data.js'
 
 const empty = {
   name: '', company: '', email: '', phone: '',
@@ -97,8 +97,12 @@ export default function Contact() {
                   Product
                   <select name="product" value={form.product} onChange={update}>
                     <option value="">Select a product</option>
-                    {services.map((s) => (
-                      <option key={s.title}>{s.title}</option>
+                    {serviceGroups.map((g) => (
+                      <optgroup key={g.id} label={g.label}>
+                        {g.items.map((s) => (
+                          <option key={s.title}>{s.title}</option>
+                        ))}
+                      </optgroup>
                     ))}
                     <option>Other</option>
                   </select>

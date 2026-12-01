@@ -18,8 +18,10 @@ export const company = {
 }
 
 // Icons: see components/Icon.jsx
+// group: 'products' (what we supply) or 'solutions' (trading services around the cargo)
 export const services = [
   {
+    group: 'products',
     icon: 'truck',
     title: 'Diesel and gasoline',
     short: 'Bulk road fuel delivered to site, on an agreed window.',
@@ -27,6 +29,7 @@ export const services = [
     specs: ['EN 590', 'Gasoil', 'Gasoline'],
   },
   {
+    group: 'products',
     icon: 'ship',
     title: 'Marine fuels',
     short: 'Bunker supply to vessels at UAE ports and anchorages.',
@@ -34,6 +37,7 @@ export const services = [
     specs: ['VLSFO', 'MGO', 'HSFO'],
   },
   {
+    group: 'products',
     icon: 'plane',
     title: 'Aviation fuel',
     short: 'Jet A-1 for operators and fuel distributors.',
@@ -41,6 +45,7 @@ export const services = [
     specs: ['Jet A-1'],
   },
   {
+    group: 'products',
     icon: 'gauge',
     title: 'LPG',
     short: 'Bulk LPG for industrial and commercial users.',
@@ -48,6 +53,15 @@ export const services = [
     specs: ['Propane', 'Butane', 'LPG mix'],
   },
   {
+    group: 'products',
+    icon: 'flask',
+    title: 'Naphtha',
+    short: 'Light, heavy and full-range naphtha for petrochemical and blending use.',
+    long: 'Supply of naphtha to petrochemical plants, refiners and blenders. Each cargo is inspected at loading, with a certificate of quality covering density, distillation range and PONA.',
+    specs: ['Light naphtha', 'Heavy naphtha', 'Full-range naphtha'],
+  },
+  {
+    group: 'products',
     icon: 'drop',
     title: 'Lubricants and base oils',
     short: 'Base oils and finished lubricants, supplied to specification.',
@@ -55,12 +69,50 @@ export const services = [
     specs: ['Group I base oil', 'Group II base oil', 'Finished lubricants'],
   },
   {
-    icon: 'pipeline',
-    title: 'Trading and logistics',
-    short: 'Sourcing, storage and shipping for trading clients.',
-    long: 'Physical sourcing and sale of petroleum products for trading clients, with storage, inspection and shipping arranged and documented end to end.',
-    specs: ['FOB', 'CFR', 'CIF', 'DAP'],
+    group: 'products',
+    icon: 'crystal',
+    title: 'Sulphur',
+    short: 'Granular and lump sulphur in bulk, for fertiliser and industrial use.',
+    long: 'Bulk supply of refinery-grade sulphur to fertiliser producers, acid plants and industrial users. Purity, moisture and ash content are tested and certified on every shipment.',
+    specs: ['Granular', 'Lump', '99.5% min purity'],
   },
+  {
+    group: 'products',
+    icon: 'sprout',
+    title: 'Urea',
+    short: 'Granular and prilled urea for agriculture and industry.',
+    long: 'Supply of fertiliser-grade and technical-grade urea, bagged or in bulk, to distributors, blenders and industrial users. Nitrogen and biuret content are certified per shipment.',
+    specs: ['46% N', 'Granular', 'Prilled'],
+  },
+  {
+    group: 'solutions',
+    icon: 'anchor',
+    title: 'Shipping and chartering',
+    short: 'Vessel chartering and freight for liquid and dry bulk cargoes.',
+    long: 'We charter tankers and bulk carriers through our network of owners and operators, and manage the voyage from nomination to discharge. You get 1 schedule and 1 contact for the whole movement.',
+    specs: ['Voyage charter', 'Time charter', 'FOB', 'CFR', 'CIF', 'DAP'],
+  },
+  {
+    group: 'solutions',
+    icon: 'tank',
+    title: 'Storage',
+    short: 'Tank storage at hub terminals in the Middle East and Asia.',
+    long: 'Storage capacity arranged at terminals in the main trading hubs, for holding, blending and staging cargoes. Stock positions and inspection reports are shared with you on an agreed schedule.',
+    specs: ['Holding', 'Blending', 'Transhipment'],
+  },
+  {
+    group: 'solutions',
+    icon: 'shield',
+    title: 'Compliance and risk management',
+    short: 'Sanctions, KYC and counterparty checks, with price and quality risk managed.',
+    long: 'Every counterparty is screened for sanctions and checked for KYC and anti-money laundering before the first trade. We also help clients manage price exposure through hedging, and quality risk through independent inspection and testing.',
+    specs: ['Sanctions screening', 'KYC and AML', 'Price hedging', 'Quality testing'],
+  },
+]
+
+export const serviceGroups = [
+  { id: 'products', label: 'Products', items: services.filter((s) => s.group === 'products') },
+  { id: 'solutions', label: 'Trading solutions', items: services.filter((s) => s.group === 'solutions') },
 ]
 
 // Core messages and the proof behind each one (from the brand kit)
@@ -71,6 +123,6 @@ export const promises = [
   { icon: 'shield', title: 'Compliance built in', proof: 'KYC and sanctions screening on every counterparty.' },
 ]
 
-export const sectors = ['Industrial', 'Construction', 'Marine', 'Aviation', 'Power', 'Distributors', 'Trading houses']
+export const sectors = ['Industrial', 'Construction', 'Marine', 'Aviation', 'Power', 'Petrochemicals', 'Agriculture', 'Distributors', 'Trading houses']
 
-export const products = ['EN 590', 'Jet A-1', 'VLSFO', 'MGO', 'LPG', 'Group II base oil']
+export const products = ['EN 590', 'Jet A-1', 'VLSFO', 'MGO', 'LPG', 'Naphtha', 'Sulphur', 'Urea', 'Base oils']

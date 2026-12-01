@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { NavLink, Link } from 'react-router-dom'
-import { services, slug } from '../data.js'
+import { serviceGroups, slug } from '../data.js'
 import Icon from './Icon.jsx'
 
 export default function Navbar() {
@@ -48,14 +48,16 @@ export default function Navbar() {
               </button>
             </div>
             <div className="dropdown-menu">
-              {services.map((s) => (
-                <Link key={s.title} to={`/services#${slug(s.title)}`} onClick={close}>
-                  <Icon name={s.icon} size={20} />
-                  <span>
-                    <strong>{s.title}</strong>
-                    <small>{s.short}</small>
-                  </span>
-                </Link>
+              {serviceGroups.map((g) => (
+                <div key={g.id} className="dropdown-group">
+                  <span className="label">{g.label}</span>
+                  {g.items.map((s) => (
+                    <Link key={s.title} to={`/services#${slug(s.title)}`} onClick={close}>
+                      <Icon name={s.icon} size={20} />
+                      <strong>{s.title}</strong>
+                    </Link>
+                  ))}
+                </div>
               ))}
             </div>
           </div>

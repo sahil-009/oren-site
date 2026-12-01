@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import PageHeader from '../components/PageHeader.jsx'
 import Icon from '../components/Icon.jsx'
-import { services, slug } from '../data.js'
+import { serviceGroups, slug } from '../data.js'
 
 const steps = [
   { title: 'Requirement', text: 'You share the product, grade, quantity, location and date.' },
@@ -16,13 +16,24 @@ export default function Services() {
       <PageHeader
         eyebrow="Services"
         image="cta.jpg"
-        title="Petroleum products, supplied as agreed"
-        subtitle="Six lines of supply for industrial, commercial and trading clients. Every one with a delivery window, a specification and a named contact."
+        title="Energy products and trading solutions"
+        subtitle="8 product lines and 3 trading solutions for industrial, commercial and trading clients. Every one with a specification, an agreed window and a named contact."
       />
 
-      <section className="section" data-theme="light">
+      {serviceGroups.map((g, gi) => (
+      <section key={g.id} className="section" data-theme="light"
+        style={gi ? { background: 'var(--surface-raised)' } : undefined}>
+        <div className="container">
+          <div className="section-head">
+            <div>
+              <span className="eyebrow">{String(gi + 1).padStart(2, '0')}</span>
+              <span className="rule" aria-hidden="true" />
+              <h2>{g.label}</h2>
+            </div>
+          </div>
+        </div>
         <div className="container service-list">
-          {services.map((s, i) => (
+          {g.items.map((s, i) => (
             <article key={s.title} id={slug(s.title)} className="service-row">
               <span className="row-num mono">{String(i + 1).padStart(2, '0')}</span>
               <div className="row-title">
@@ -39,6 +50,7 @@ export default function Services() {
           ))}
         </div>
       </section>
+      ))}
 
       <section className="section">
         <div className="container">
