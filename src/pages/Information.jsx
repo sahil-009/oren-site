@@ -18,19 +18,19 @@ const beliefs = [
 ]
 
 const compliance = [
-  { icon: 'shield', title: 'Sanctions, KYC and AML', text: 'Screening and anti-money laundering checks on every counterparty before the first trade.' },
+  { icon: 'shield', title: 'Compliance policy', text: 'A written compliance policy applied to every counterparty and every trade.' },
   { icon: 'document', title: 'Documentation standards', text: 'Certificates of quality, delivery notes and invoices that clear first time.' },
-  { icon: 'gauge', title: 'Risk management', text: 'Price exposure managed through hedging, credit risk through counterparty review, and quality risk through independent testing.' },
+  { icon: 'gauge', title: 'Risk management', text: 'Price exposure managed through hedging, and credit risk through counterparty review.' },
   { icon: 'clock', title: 'Licences', text: 'Trade licence and permits held in the UAE. Details available on request.' },
 ]
 
 const faqs = [
-  { q: 'Which products do you supply?', a: 'Diesel (EN 590), gasoline, marine fuels (VLSFO, MGO), Jet A-1, LPG, naphtha, base oils and finished lubricants, plus sulphur and urea in bulk.' },
+  { q: 'Which products do you supply?', a: 'Diesel (EN 590), gasoline, marine fuels (VLSFO, MGO), Jet A-1, LPG, naphtha, base oils and finished lubricants, plus sulphur in bulk.' },
   { q: 'Where do you deliver?', a: 'Across the UAE, and to other GCC markets by agreement. Tell us the location and we will confirm.' },
   { q: 'What documents come with a delivery?', a: 'A certificate of quality, a delivery note and an invoice. Inspection reports are available on request.' },
-  { q: 'Can you handle shipping, storage and compliance for us?', a: 'Yes. We charter vessels, arrange tank storage at hub terminals, and run sanctions, KYC and AML checks. These can be taken with a cargo or on their own.' },
+  { q: 'Can you handle shipping and compliance for us?', a: 'Yes. We charter vessels and handle compliance and trade documentation. These can be taken with a cargo or on their own.' },
   { q: 'Can you share prices online?', a: 'Pricing depends on grade, quantity and location. Happy to discuss that directly. Message us or email the team.' },
-  { q: 'How do I open an account?', a: 'Send us your requirement. Your account lead will guide you through onboarding and KYC.' },
+  { q: 'How do I open an account?', a: 'Send us your requirement. Your account lead will guide you through onboarding.' },
 ]
 
 export default function Information() {

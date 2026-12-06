@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { company, serviceGroups, promises, sectors, products, slug } from '../data.js'
+import { company, serviceGroups, promises, products, slug } from '../data.js'
 import Icon from '../components/Icon.jsx'
 
 export default function Home() {
@@ -12,8 +12,8 @@ export default function Home() {
           <span className="rule" aria-hidden="true" />
           <h1>{company.tagline}</h1>
           <p className="lead">
-            Oren Energy Service sources, trades and delivers petroleum products,
-            petrochemicals and fertilisers for industrial, commercial and trading clients across the Gulf and
+            Oren Energy Service sources, trades and delivers petroleum products
+            and petrochemicals for industrial, commercial and trading clients across the Gulf and
             beyond.
           </p>
           <div className="hero-actions">
@@ -33,19 +33,20 @@ export default function Home() {
 
       <section className="section" data-theme="light">
         <div className="container intro intro-photo">
-          <div className="photo-panel" style={{ '--photo': 'url(/images/about.jpg)' }} aria-hidden="true" />
+          <div className="photo-panel" style={{ '--photo': 'url(/images/crude.jpg)' }} aria-hidden="true" />
           <div>
             <span className="eyebrow">How we work</span>
             <span className="rule" aria-hidden="true" />
             <h2>Reliability is a number, not an adjective.</h2>
             <p className="lead">
-              On time, on specification, on quantity. Every order has an agreed
-              delivery window, a certificate of quality and one named contact who
-              answers for it.
+              We work across the oil and gas chain, from refined fuels and LPG to
+              naphtha and sulphur. Every cargo has an agreed delivery window, a
+              certificate of quality and one named contact who answers for it.
             </p>
             <p>
-              If a delivery is going to move, you hear it from us first, with the
-              reason and the time of the next update.
+              On time, on specification, on quantity. If a delivery is going to
+              move, you hear it from us first, with the reason and the time of
+              the next update.
             </p>
             <Link to="/information" className="link-line">About Oren</Link>
           </div>
@@ -71,11 +72,6 @@ export default function Home() {
                     <Icon name={s.icon} size={28} />
                     <h3>{s.title}</h3>
                     <p>{s.short}</p>
-                    <span className="specs">
-                      {s.specs.map((x) => (
-                        <span key={x} className="spec">{x}</span>
-                      ))}
-                    </span>
                   </Link>
                 ))}
               </div>
@@ -105,16 +101,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="strip">
-        <div className="container strip-inner">
-          <span className="label">Clients we supply</span>
-          <ul>
-            {sectors.map((s) => (
-              <li key={s}>{s}</li>
-            ))}
-          </ul>
-        </div>
-      </section>
 
       <section className="cta photo-bg" style={{ '--photo': 'url(/images/cta.jpg)' }}>
         <div className="container cta-inner">

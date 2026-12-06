@@ -30,7 +30,7 @@ npm run preview    # serves the build on port 4173
 - Brand colours, fonts and spacing: top of `src/index.css`
 - Logos: `public/brand/`
 - Background images: `public/images/` (`hero.jpg`, `about.jpg`, `cta.jpg`,
-  `pipes.jpg`, `sea.jpg`, `city.jpg`).
+  `pipes.jpg`, `sea.jpg`, `city.jpg`, `crude.jpg`).
   These are AI-generated abstract textures; replace with real operations
   photography when available, keeping the same file names.
 

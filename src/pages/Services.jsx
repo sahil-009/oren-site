@@ -19,14 +19,14 @@ export default function Services() {
         eyebrow="Services"
         image="pipes.jpg"
         title="Energy products and trading solutions"
-        subtitle="8 product lines and 3 trading solutions for industrial, commercial and trading clients. Every one with a specification, an agreed window and a named contact."
+        subtitle="7 product lines and 2 trading solutions for industrial, commercial and trading clients. Every one with a specification, an agreed window and a named contact."
       />
 
       {serviceGroups.map((g, gi) => (
       <Fragment key={g.id}>
       {gi > 0 && (
         <PhotoBand image="about.jpg" eyebrow="Around the cargo">
-          Shipping, storage and compliance, arranged around your product and run by the same named contact.
+          Shipping and compliance, arranged around your product and run by the same named contact.
         </PhotoBand>
       )}
       <section className="section" data-theme="light"
@@ -49,11 +49,6 @@ export default function Services() {
                 <h3>{s.title}</h3>
               </div>
               <p>{s.long}</p>
-              <span className="specs">
-                {s.specs.map((x) => (
-                  <span key={x} className="spec">{x}</span>
-                ))}
-              </span>
             </article>
           ))}
         </div>
